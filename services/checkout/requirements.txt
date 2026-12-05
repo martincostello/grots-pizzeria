@@ -7,7 +7,7 @@ PyJWT==2.15.1
 
 # OpenTelemetry
 opentelemetry-distro==0.66b3
-opentelemetry-exporter-otlp==1.45.3
+opentelemetry-exporter-otlp==1.46.1
 opentelemetry-instrumentation-fastapi==0.66b3
 opentelemetry-instrumentation-system-metrics==0.66b3
 opentelemetry-processor-baggage==0.66b3
