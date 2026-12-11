@@ -3,7 +3,7 @@ module github.com/martincostello/grots-pizzeria/services/delivery
 go 1.27.0
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
 	go.opentelemetry.io/contrib/exporters/autoexport v0.73.0
