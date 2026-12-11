@@ -41,7 +41,7 @@ services:
     depends_on: *after-collector
 
   otelcol:
-    image: otel/opentelemetry-collector:0.166.0-amd64@sha256:eb2ba41336360f803f17538beaa916d3797f068a65a65f7efadaa0650be038b3
+    image: otel/opentelemetry-collector:0.167.0-amd64@sha256:1f521278916286b9e59d77fcdee568f8b6496a2815cb91c59bebb3adea61d2f1
     command: ["--config=/etc/otelcol/config.yaml"]
     ports:
       - "4319:4318"
