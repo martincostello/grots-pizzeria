@@ -158,7 +158,6 @@
             <ruleset>META-INF/pmd/rulesets/java/quickstart.xml</ruleset>
           </rulesets>
           <printFailingErrors>true</printFailingErrors>
-          <!-- Otherwise PMD assumes the latest Java it knows, which the JDK's classes may not match -->
           <targetJdk>${java.version}</targetJdk>
         </configuration>
         <dependencies>
