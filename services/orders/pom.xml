@@ -155,7 +155,7 @@
         <version>3.28.0</version>
         <configuration>
           <rulesets>
-            <ruleset>rulesets/java/quickstart.xml</ruleset>
+            <ruleset>META-INF/pmd/rulesets/java/quickstart.xml</ruleset>
           </rulesets>
           <printFailingErrors>true</printFailingErrors>
         </configuration>
