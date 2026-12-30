@@ -19,7 +19,7 @@
     <java.version>25</java.version>
     <opentelemetry-instrumentation.version>2.34.0</opentelemetry-instrumentation.version>
     <otel.agent.dir>${project.build.directory}/otel</otel.agent.dir>
-    <pmd.version>7.30.0</pmd.version>
+    <pmd.version>7.31.0</pmd.version>
     <springdoc.version>3.3.1</springdoc.version>
   </properties>
 
@@ -155,9 +155,10 @@
         <version>3.28.0</version>
         <configuration>
           <rulesets>
-            <ruleset>rulesets/java/quickstart.xml</ruleset>
+            <ruleset>META-INF/pmd/rulesets/java/quickstart.xml</ruleset>
           </rulesets>
           <printFailingErrors>true</printFailingErrors>
+          <targetJdk>${java.version}</targetJdk>
         </configuration>
         <dependencies>
           <!-- The latest PMD, which understands the latest Java -->
