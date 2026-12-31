@@ -130,5 +130,5 @@ export const openApiDocument = swaggerJsdoc({
       },
     },
   },
-  apis: [fileURLToPath(new URL('./server.js', import.meta.url))],
+  apis: [fileURLToPath(new URL('./server.js', import.meta.url)).replaceAll('\\', '/')],
 });
