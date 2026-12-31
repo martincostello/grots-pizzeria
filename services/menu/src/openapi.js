@@ -130,6 +130,5 @@ export const openApiDocument = swaggerJsdoc({
       },
     },
   },
-  // glob (used by swagger-jsdoc) treats backslashes as escapes, so use forward slashes on Windows
   apis: [fileURLToPath(new URL('./server.js', import.meta.url)).replaceAll('\\', '/')],
 });
